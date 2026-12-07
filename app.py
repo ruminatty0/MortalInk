@@ -306,53 +306,53 @@ st.markdown(f"""
         border-color: {border_color} !important;
         margin: 28px 0 !important;
     }}
-@media (max-width: 768px) {
-        .hero-title {
+@media (max-width: 768px) {{
+        .hero-title {{
             font-size: clamp(2.4rem, 12vw, 3.6rem) !important;
             margin-top: -10px !important;
             margin-bottom: 12px !important;
-        }
-        html, body, p, span, label, li, .stMarkdown ul li {
+        }}
+        html, body, p, span, label, li, .stMarkdown ul li {{
             font-size: 1.0rem !important;
             line-height: 1.4 !important;
-        }
-        .project-desc {
+        }}
+        .project-desc {{
             font-size: 1.02rem !important;
             text-align: left !important;
-        }
-        .disclaimer {
+        }}
+        .disclaimer {{
             font-size: 0.85rem !important;
             text-align: left !important;
-        }
-        h2 {
+        }}
+        h2 {{
             font-size: 1.5rem !important;
-        }
-        h3 {
+        }}
+        h3 {{
             font-size: 1.25rem !important;
-        }
-        div[data-testid="stSelectbox"] label p {
+        }}
+        div[data-testid="stSelectbox"] label p {{
             font-size: 1.1rem !important;
-        }
-        div[data-baseweb="select"] {
+        }}
+        div[data-baseweb="select"] {{
             min-height: 48px !important;
-        }
+        }}
         div[data-baseweb="select"] div,
-        div[data-baseweb="select"] span {
+        div[data-baseweb="select"] span {{
             font-size: 1.05rem !important;
-        }
-        .preview-grid {
+        }}
+        .preview-grid {{
             grid-template-columns: 1fr !important;
             gap: 12px !important;
-        }
-        .preview-card {
+        }}
+        .preview-card {{
             padding: 14px !important;
-        }
-        .restriction-box {
+        }}
+        .restriction-box {{
             min-height: auto !important;
             padding: 14px !important;
             margin-bottom: 10px !important;
-        }
-    }
+        }}
+    }}
 </style>
 """, unsafe_allow_html=True)
 
